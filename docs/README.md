@@ -8,5 +8,4 @@ Hometrainer (VCL) is one of [Richèl Bilderbeek's tools](https://richelbilderbee
 
 ## Links
 
-- [Source code](https://github.com/richelbilderbeek/HometrainerVcl)
 - [Richèl Bilderbeek's tools](https://richelbilderbeek.github.io/tools/)
