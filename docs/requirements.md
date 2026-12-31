@@ -12,7 +12,7 @@ The requirements of these requirements.
 
 | ID | Requirement | Status | Proof |
 | ---- | ------------- | -------- | ------- |
-| R1.1 | All requirements are kept in `docs/requirements.md`, in a table for each section | Done | [1](https://github.com/richelbilderbeek/HometrainerVcl/blob/master/docs/requirements.md) |
+| R1.1 | All requirements are kept in `docs/requirements.md`, in a table for each section | Done | [1](https://github.com/richelbilderbeek/HometrainerVcl/blob/main/docs/requirements.md) |
 | R1.1.1 | A table of requirements has the columns 'ID' (such as `R1.1`), 'Requirement' (its text), 'Status' and 'Proof' | Done | [1](#1-requirements) |
 | R1.1.2 | The status of a requirement is 'Done' or 'To do' | Done | [1](#1-requirements) |
 | R1.1.3 | The 'Proof' column links to one or more pieces of proof that the requirement is done, such as a CI script, a screenshot or a GitHub issue that has been closed with success | Done | [1](#1-requirements) |
@@ -31,14 +31,14 @@ The requirements of these requirements.
 | ID | Requirement | Status | Proof |
 | ---- | ------------- | -------- | ------- |
 | R3.1 | The code is in [a public repository](https://github.com/richelbilderbeek/HometrainerVcl) | Done | [1](https://github.com/richelbilderbeek/HometrainerVcl) |
-| R3.2 | Written in C++ | Done | [1](https://github.com/richelbilderbeek/HometrainerVcl/blob/master/code/ProjectCreateDoc.cpp) |
-| R3.3 | HometrainerVcl is free software, with the GPL 3.0 license | Done | [1](https://github.com/richelbilderbeek/HometrainerVcl/blob/master/LICENSE) |
+| R3.2 | Written in C++ | Done | [1](https://github.com/richelbilderbeek/HometrainerVcl/blob/main/code/ProjectCreateDoc.cpp) |
+| R3.3 | HometrainerVcl is free software, with the GPL 3.0 license | Done | [1](https://github.com/richelbilderbeek/HometrainerVcl/blob/main/LICENSE) |
 
 ## 4. Website
 
 | ID | Requirement | Status | Proof |
 | ---- | ------------- | -------- | ------- |
-| R4.1 | There is a Zensical website about HometrainerVcl, that is updated by a CI script | Done | [1](https://github.com/richelbilderbeek/HometrainerVcl/blob/master/.github/workflows/create_zensical_website.yaml), [2](https://github.com/richelbilderbeek/HometrainerVcl/actions/workflows/create_zensical_website.yaml) |
-| R4.2 | The visitors of each page are counted with GoatCounter, without using cookies | Done | [1](https://github.com/richelbilderbeek/HometrainerVcl/blob/master/docs/javascripts/goatcounter.js) |
+| R4.1 | There is a Zensical website about HometrainerVcl, that is updated by a CI script | Done | [1](https://github.com/richelbilderbeek/HometrainerVcl/blob/main/.github/workflows/create_zensical_website.yaml), [2](https://github.com/richelbilderbeek/HometrainerVcl/actions/workflows/create_zensical_website.yaml) |
+| R4.2 | The visitors of each page are counted with GoatCounter, without using cookies | Done | [1](https://github.com/richelbilderbeek/HometrainerVcl/blob/main/docs/javascripts/goatcounter.js) |
 
 <!-- markdownlint-enable MD013 -->
